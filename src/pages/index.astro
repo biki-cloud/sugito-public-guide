@@ -1,0 +1,110 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { SITE_CONFIG } from '../config';
+---
+<Layout title="ホーム" description={SITE_CONFIG.description}>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <p class="hero-tag">埼玉県北葛飾郡 杉戸町</p>
+      <h1 class="hero-title">杉戸町の<br />公共施設ガイド</h1>
+      <p class="hero-sub">図書館・公民館・体育館・子育て支援施設の情報をまとめました。町にお住まいの方も、これから引っ越してくる方も、暮らしに役立つ施設を探せます。</p>
+      <div class="hero-actions">
+        <a href="/libraries/" class="btn-primary">図書館・学習施設</a>
+        <a href="/sports/" class="btn-outline">スポーツ・公民館</a>
+        <a href="/childcare/" class="btn-outline">子育て支援</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="features">
+    <div class="features-inner">
+      <div class="feature-card">
+        <div class="feature-icon">📚</div>
+        <h3>図書館・学習施設</h3>
+        <p>杉戸町立図書館や生涯学習センター（カルスタすぎと）など、本を借りたり学んだりできる施設をまとめました。</p>
+        <a href="/libraries/">詳しく見る →</a>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🏃</div>
+        <h3>スポーツ・公民館</h3>
+        <p>総合体育館（アリーナすぎと）や各地区の公民館など、運動や地域活動に使える施設を紹介します。</p>
+        <a href="/sports/">詳しく見る →</a>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🧸</div>
+        <h3>子育て支援</h3>
+        <p>子育て支援センターや児童館など、親子で利用できる施設や子育て情報をまとめました。</p>
+        <a href="/childcare/">詳しく見る →</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="info-section">
+    <div class="info-inner">
+      <h2>杉戸町について</h2>
+      <p>杉戸町（すぎとまち）は埼玉県北葛飾郡にある町です。東武動物公園駅が町の玄関口で、都心へのアクセスも良く、自然と暮らしやすさが両立した地域です。このサイトでは、そんな杉戸町の公共施設情報をわかりやすくまとめています。</p>
+    </div>
+  </section>
+
+  <section class="disclaimer-section">
+    <div class="disclaimer-inner">
+      <p>掲載情報は杉戸町公式サイト等の公開情報に基づいています。最新の開館時間・休館日・利用条件は、必ず杉戸町公式サイトでご確認ください。</p>
+    </div>
+  </section>
+
+  <p class="last-updated">最終更新: {SITE_CONFIG.lastUpdated}</p>
+
+</Layout>
+
+<style>
+  .hero {
+    padding: 10rem 1.5rem 5rem;
+    background: linear-gradient(135deg, #065f46 0%, #059669 100%);
+    color: white; text-align: center;
+  }
+  .hero-inner { max-width: 700px; margin: 0 auto; }
+  .hero-tag { font-size: 0.85rem; letter-spacing: 0.1em; margin-bottom: 1.5rem; opacity: 0.9; }
+  .hero-title { font-size: 2.5rem; font-weight: 700; line-height: 1.4; margin-bottom: 1.5rem; }
+  .hero-sub { font-size: 0.95rem; line-height: 1.8; opacity: 0.9; margin-bottom: 2.5rem; }
+  .hero-actions { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+  .btn-primary {
+    display: inline-block; padding: 0.9rem 2rem; background: white; color: #065f46;
+    font-size: 0.9rem; font-weight: 600; text-decoration: none; transition: opacity 0.2s;
+  }
+  .btn-primary:hover { opacity: 0.9; }
+  .btn-outline {
+    display: inline-block; padding: 0.9rem 2rem; border: 1px solid rgba(255,255,255,0.6);
+    color: white; font-size: 0.9rem; font-weight: 500; text-decoration: none;
+  }
+
+  .features { padding: 5rem 1.5rem; background: #ecfdf5; }
+  .features-inner {
+    max-width: 1000px; margin: 0 auto;
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem;
+  }
+  .feature-card { padding: 2.5rem 2rem; border: 1px solid #d1fae5; background: white; text-align: center; border-radius: 8px; }
+  .feature-icon { font-size: 2.5rem; margin-bottom: 1rem; }
+  .feature-card h3 { font-size: 1.1rem; font-weight: 600; color: #065f46; margin-bottom: 0.8rem; }
+  .feature-card p { font-size: 0.9rem; color: var(--color-sub); line-height: 1.8; margin-bottom: 1rem; }
+  .feature-card a { font-size: 0.85rem; color: #059669; text-decoration: none; font-weight: 500; }
+
+  .info-section { padding: 4rem 1.5rem; background: var(--color-bg); }
+  .info-inner { max-width: 700px; margin: 0 auto; text-align: center; }
+  .info-inner h2 { font-size: 1.5rem; font-weight: 700; color: #065f46; margin-bottom: 1.2rem; }
+  .info-inner p { font-size: 0.92rem; color: var(--color-sub); line-height: 1.9; }
+
+  .disclaimer-section { padding: 0 1.5rem 4rem; background: var(--color-bg); }
+  .disclaimer-inner {
+    max-width: 700px; margin: 0 auto; padding: 1.5rem;
+    background: #ecfdf5; border-left: 4px solid #059669; border-radius: 4px;
+  }
+  .disclaimer-inner p { font-size: 0.85rem; color: #065f46; line-height: 1.8; }
+
+  .last-updated { text-align: center; padding: 2rem; font-size: 0.8rem; color: var(--color-sub); background: var(--color-bg); }
+
+  @media (max-width: 640px) {
+    .hero { padding: 8rem 1.5rem 4rem; }
+    .hero-title { font-size: 1.8rem; }
+  }
+</style>

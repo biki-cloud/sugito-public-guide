@@ -1,0 +1,111 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+<Layout title="スポーツ施設・公民館" description="杉戸町の体育館・運動施設・各地区公民館の情報をまとめました。運動や地域活動の拠点をご紹介します。">
+
+  <section class="page-header">
+    <div class="page-header-inner">
+      <h1>スポーツ施設・公民館</h1>
+      <p>体を動かしたり、地域で集まったり。杉戸町の運動・活動拠点をまとめました。</p>
+    </div>
+  </section>
+
+  <section class="facilities">
+    <div class="facilities-inner">
+
+      <article class="facility-card">
+        <h2>杉戸町総合体育館（アリーナすぎと）</h2>
+        <p class="facility-desc">町を代表する屋内スポーツ施設です。各種競技に対応したアリーナのほか、トレーニングルームや武道場などを備え、幅広いスポーツ活動に利用されています。</p>
+        <ul class="facility-points">
+          <li>アリーナ（屋内競技）</li>
+          <li>トレーニングルーム</li>
+          <li>武道場</li>
+        </ul>
+      </article>
+
+      <article class="facility-card">
+        <h2>運動公園・キャンプ場</h2>
+        <p class="facility-desc">屋外で運動やレクリエーションを楽しめる施設です。グラウンドや広場、近隣のキャンプ場など、自然の中で体を動かせる環境が整っています。</p>
+        <ul class="facility-points">
+          <li>屋外グラウンド・広場</li>
+          <li>レクリエーション利用</li>
+          <li>近隣キャンプ場</li>
+        </ul>
+      </article>
+
+      <article class="facility-card">
+        <h2>各地区公民館</h2>
+        <p class="facility-desc">泉公民館・南公民館・西公民館など、地区ごとに設けられた集会・活動の拠点です。地域のサークル活動や講座、住民の集まりなどに利用されています。</p>
+        <ul class="facility-points">
+          <li>泉公民館</li>
+          <li>南公民館</li>
+          <li>西公民館 ほか</li>
+        </ul>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="map-section">
+    <div class="map-inner">
+      <h2>杉戸町のスポーツ施設マップ</h2>
+      <div class="map-container">
+        <iframe src="https://www.google.com/maps?q=杉戸町+体育館&output=embed" width="100%" height="350" style="border:0; border-radius: 8px;" allowfullscreen="" loading="lazy" title="杉戸町のスポーツ施設周辺地図"></iframe>
+      </div>
+      <p class="map-note">※ マップ上の表示は目安です。正確な場所は杉戸町公式サイトをご確認ください。</p>
+    </div>
+  </section>
+
+  <section class="disclaimer-section">
+    <div class="disclaimer-inner">
+      <p>施設名・利用時間・利用方法などは変更される場合があります。ご利用前に、必ず杉戸町公式サイトで最新情報をご確認ください。</p>
+    </div>
+  </section>
+
+</Layout>
+
+<style>
+  .page-header {
+    padding: 9rem 1.5rem 4rem;
+    background: linear-gradient(135deg, #065f46 0%, #059669 100%);
+    color: white; text-align: center;
+  }
+  .page-header-inner { max-width: 700px; margin: 0 auto; }
+  .page-header h1 { font-size: 2rem; font-weight: 700; margin-bottom: 1rem; }
+  .page-header p { font-size: 0.95rem; line-height: 1.8; opacity: 0.9; }
+
+  .facilities { padding: 4rem 1.5rem; background: var(--color-bg); }
+  .facilities-inner {
+    max-width: 800px; margin: 0 auto;
+    display: grid; gap: 2rem;
+  }
+  .facility-card {
+    padding: 2rem; background: white; border: 1px solid #d1fae5;
+    border-radius: 8px; border-top: 4px solid #059669;
+  }
+  .facility-card h2 { font-size: 1.25rem; font-weight: 700; color: #065f46; margin-bottom: 1rem; }
+  .facility-desc { font-size: 0.92rem; color: var(--color-sub); line-height: 1.9; margin-bottom: 1.2rem; }
+  .facility-points { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 0.6rem; }
+  .facility-points li {
+    font-size: 0.82rem; color: #065f46; background: #ecfdf5;
+    padding: 0.4rem 0.9rem; border-radius: 999px;
+  }
+
+  .disclaimer-section { padding: 0 1.5rem 4rem; background: var(--color-bg); }
+  .disclaimer-inner {
+    max-width: 800px; margin: 0 auto; padding: 1.5rem;
+    background: #ecfdf5; border-left: 4px solid #059669; border-radius: 4px;
+  }
+  .disclaimer-inner p { font-size: 0.85rem; color: #065f46; line-height: 1.8; }
+
+  .map-section { padding: 3rem 1.5rem; background: var(--color-bg); }
+  .map-inner { max-width: 800px; margin: 0 auto; }
+  .map-inner h2 { font-size: 1.2rem; font-weight: 700; color: #065f46; margin-bottom: 1.5rem; }
+  .map-container { margin-bottom: 1rem; }
+  .map-note { font-size: 0.8rem; color: var(--color-sub); }
+
+  @media (max-width: 640px) {
+    .page-header { padding: 7.5rem 1.5rem 3rem; }
+    .page-header h1 { font-size: 1.6rem; }
+  }
+</style>
